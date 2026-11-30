@@ -91,6 +91,7 @@ const blockRegistry = {
   "acf/home-section": () => import("../HomeSection/HomeSection.vue"),
   "acf/icon-section": () => import("../IconSection/IconSection.vue"),
   "acf/image-grid": () => import("../ImageGrid/ImageGrid.vue"),
+  "acf/section": () => import("../Section/Section.vue"),
   "acf/inset-widget": () => import("../InsetWidget/InsetWidget.vue"),
   "acf/intro-context": () => import("../IntroContext/IntroContext.vue"),
   "acf/list-block-grid": () => import("../ListBlockGrid/ListBlockGrid.vue"),
@@ -109,10 +110,8 @@ const blockRegistry = {
     import("../MediaContextCard/MediaContextCard.vue"),
   "acf/bg-inset-media-context": () =>
     import("../BgInsetMediaContext/BgInsetMediaContext.vue"),
-  "acf/progress-bar": () =>
-    import("../ProgressBar/ProgressBar.vue"),
-  "acf/pop-open-section": () =>
-  import("../PopOpenSection/PopOpenSection.vue"),
+  "acf/progress-bar": () => import("../ProgressBar/ProgressBar.vue"),
+  "acf/pop-open-section": () => import("../PopOpenSection/PopOpenSection.vue"),
 
   "core/heading": () => import("../Heading/Heading.vue"),
   "core/group": () => import("../Group/Group.vue"),
@@ -230,6 +229,7 @@ function getPlaceholderHeight(item) {
     "acf/home-section": 250,
     "acf/icon-section": 250,
     "acf/image-grid": 500,
+    "acf/section": 500,
     "acf/inset-widget": 250,
     "acf/list-block-grid": 250,
     "acf/media-aside": 250,

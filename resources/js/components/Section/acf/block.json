@@ -1,0 +1,17 @@
+{
+  "name": "acf/section",
+  "title": "Section",
+  "description": "A flexible section container supporting 1 to 3 columns, custom backgrounds, top borders, padding, and full-bleed layouts.",
+  "category": "colby-layout",
+  "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' height='24px' width='24px' fill='#1f1f1f'><path d='M4,5V19h6V5H4ZM2,21V3H20V7q-0.25,0-0.49,0T19,7q-0.27,0-0.51,0T18,7V5H12V19h6V17q0.25,0 0.49,0T19,17q0.28,0 0.51,0T20,17v4H2Zm10-9Zm-2,0h2H10Zm0,0Zm8,3V13H16V11h2V9h2v2h2v2H20v2H18Z'/></svg>",
+  "keywords": ["section", "columns", "layout", "container", "wrapper"],
+  "acf": {
+    "mode": "edit",
+    "blockVersion": 2
+  },
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "jsx": false
+  }
+}
