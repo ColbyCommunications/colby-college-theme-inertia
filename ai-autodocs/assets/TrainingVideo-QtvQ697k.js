@@ -1,0 +1,2 @@
+import{u as i,j as t,M as r}from"./blocks-Cm-RM485.js";import"./preload-helper-CFmavrw1.js";import"./_commonjsHelpers-CE1G-McA.js";import"./iframe-piZfcMeQ.js";function e(n){return t.jsxs(t.Fragment,{children:[t.jsx(r,{title:"Blocks/Endpoint Filter/Training Video"}),`
+`,t.jsx("video",{controls:!0,children:t.jsx("source",{src:"https://www.colby.edu/communications/training-videos/Blocks_Accordion_final.mp4",type:"video/mp4"})})]})}function p(n={}){const{wrapper:o}={...i(),...n.components};return o?t.jsx(o,{...n,children:t.jsx(e,{...n})}):e()}export{p as default};
