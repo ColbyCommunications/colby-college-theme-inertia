@@ -1,0 +1,23 @@
+# ListContext.stories.js
+
+**Source** · `resources/js/components/ListContext/storybook/ListContext.stories.js`  
+**Category** · Story fixture  
+**Size** · 53 source lines
+
+Defines Storybook scenarios for ListContext. The exported variants are entry points for manual review and, where tagged, automated interaction checks.
+
+[Subsystem guide](../../../../../../08-testing.md) · [Source index](../../../../../../15-file-index.md)
+
+## Imported packages
+
+`storybook/test`
+
+## Story variants
+
+`Default` · `Small`
+
+Source indicators · interaction play function, fixture args.
+
+## Related source
+
+- [`resources/js/components/ListContext/ListContext.vue`](../ListContext.vue.md)

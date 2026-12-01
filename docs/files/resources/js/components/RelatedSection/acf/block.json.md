@@ -1,0 +1,21 @@
+# block.json
+
+**Source** · `resources/js/components/RelatedSection/acf/block.json`  
+**Category** · Block registration  
+**Size** · 15 source lines
+
+Declares the Gutenberg editor block `acf/related-section` for the RelatedSection subsystem.
+
+[Subsystem guide](../../../../../../07-runtime.md) · [Source index](../../../../../../15-file-index.md)
+
+| Key | Declared value |
+| --- | --- |
+| `name` | `"acf/related-section"` |
+| `title` | `"Related Section"` |
+| `category` | `"layout"` |
+| `description` | `"Component typically found at the bottom of post style pages."` |
+| `supports` | `{"align": false}` |
+| `acf` | `{"mode": "edit", "blockVersion": 2}` |
+## Related source
+
+- [`resources/js/components/RelatedSection/acf/fields.php`](fields.php.md)

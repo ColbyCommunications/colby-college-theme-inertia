@@ -1,0 +1,9 @@
+# Dependencies and build
+
+[Documentation home](README.md) · [Source index](15-file-index.md)
+
+Use the npm lockfile with `npm ci`. Keep Composer's lockfile and production autoloader consistent. The root Composer manifest supplies the BoxyBird adapter and Symfony VarDumper. SimpleSAMLphp has a separate bundled dependency tree and autoloader. Review both PHP dependency sets when updating runtime versions. The root `>=7.1` declaration is a manifest constraint. Verify the effective PHP floor against WordPress, plugins, lockfiles and the code before deploying. [`composer.json`](files/composer.json.md), [`composer.lock`](files/composer.lock.md), [`package-lock.json`](files/package-lock.json.md), [`directory_form_auth.php`](files/directory_form_auth.php.md)
+
+`npm run build` starts Vite at `resources/js/app.js`. Vue and SVG plugins transform components and SVG imports. Vite writes ES assets and `dist/.vite/manifest.json` with a deployment base of `/wp-content/themes/colby-college-theme-inertia/dist/`. The theme uses the manifest entry for its JS and CSS. The build leaves existing files in `dist` because `emptyOutDir` is false. Release tooling needs to account for old hashed chunks and cache consistency. [`vite.config.js`](files/vite.config.js.md), [`functions.php`](files/functions.php.md)
+
+The separate Storybook build writes `storybook-static`. Page modules use eager resolution, while many block modules use dynamic imports. Inspect the generated manifest and browser network activity before attributing a bundle-size change to a particular import. The 404 page imports Search statically and the utility menu imports it asynchronously. [`resources/js/app.js`](files/resources/js/app.js.md), [`resources/js/pages/Errors/NotFound.vue`](files/resources/js/pages/Errors/NotFound.vue.md), [`resources/js/components/Menus/UtilityMenu.vue`](files/resources/js/components/Menus/UtilityMenu.vue.md)

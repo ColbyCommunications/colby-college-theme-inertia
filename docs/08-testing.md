@@ -1,0 +1,9 @@
+# Testing and accessibility
+
+[Documentation home](README.md) · [Source index](15-file-index.md)
+
+Storybook discovers component stories and MDX guides. Vitest uses their annotations to exercise stories in headless Chromium through Playwright. The `skip-test` tag excludes scenarios from the project, and the npm test command disables file parallelism. Stories include `play` functions to exercise component interactions. The setup applies project and accessibility addon annotations. Project accessibility mode is `todo`, which surfaces findings without making them a failing gate. The preview decorator initializes `window.colby` and sets animations enabled, so check story-level overrides when diagnosing timing-sensitive tests. [`.storybook/main.js`](files/.storybook/main.js.md), [`.storybook/preview.js`](files/.storybook/preview.js.md), [`.storybook/vitest.setup.js`](files/.storybook/vitest.setup.js.md), [`vitest.config.js`](files/vitest.config.js.md)
+
+For regressions, start with the story and fixtures beside the affected component. Then use WordPress to verify prepared props for both page templates, nested group and accordion data, and plugin iframe rendering. Test focus and keyboard navigation in menus, search, accordions and carousels. Verify media priority on mobile and desktop and test the animation flag where components read it. [`resources/js/components/TextGroup/TextGroup.vue`](files/resources/js/components/TextGroup/TextGroup.vue.md), [`resources/js/components/Search/Search.vue`](files/resources/js/components/Search/Search.vue.md), [`resources/js/components/Carousel/Carousel.vue`](files/resources/js/components/Carousel/Carousel.vue.md)
+
+**Not present** · a theme-wide integrated WordPress test workflow or a Storybook test step in the publishing job. The presence of a11y tooling and interaction stories establishes the available QA mechanisms. Results and coverage require execution.
