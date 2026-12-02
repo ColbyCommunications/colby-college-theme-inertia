@@ -41,6 +41,7 @@ import Paragraph from "../Paragraph/Paragraph.vue";
 import ContextSection from "../ContextSection/ContextSection.vue";
 import Grid from "../Grid/Grid.vue";
 import Mosaic from "../Mosaic/Mosaic.vue";
+import Embed from "../Embed/Embed.vue";
 
 const props = defineProps({
   columns: { type: [Number, String], default: 1 },
@@ -59,6 +60,7 @@ const componentMap = {
   context_section: ContextSection,
   grid: Grid,
   mosaic: Mosaic,
+  embed: Embed,
 };
 
 const isTruthy = (val) =>
