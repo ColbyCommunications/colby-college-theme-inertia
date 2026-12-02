@@ -98,7 +98,25 @@ if ( ! function_exists( 'colby_section_column_layouts' ) ) {
             'label'        => 'Mosaic',
             'name'         => 'mosaic_clone',
             'type'         => 'clone',
-            'clone'        => array( 0 => 'group_mosaic_block' ), // Replace with your Mosaic field group key
+            'clone'        => array( 0 => 'group_mosaic_block' ),
+            'display'      => 'seamless',
+            'prefix_label' => 0,
+            'prefix_name'  => 0,
+          ),
+        ),
+      ),
+      "layout_section_{$col}_embed" => array(
+        'key'        => "layout_section_{$col}_embed",
+        'name'       => 'embed',
+        'label'      => 'Embed',
+        'display'    => 'block',
+        'sub_fields' => array(
+          array(
+            'key'          => "field_section_{$col}_clone_embed",
+            'label'        => 'Embed',
+            'name'         => 'embed_clone',
+            'type'         => 'clone',
+            'clone'        => array( 0 => 'group_63caf7a3df4c7' ),
             'display'      => 'seamless',
             'prefix_label' => 0,
             'prefix_name'  => 0,
