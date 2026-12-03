@@ -5,7 +5,7 @@
     :target="url && new_tab ? '_blank' : undefined"
     :rel="url && new_tab ? 'noopener noreferrer' : undefined"
     class="media-item block w-full focus:outline focus:outline-2 focus:outline-gold"
-    :class="url ? 'group cursor-pointer' : ''"
+    :class="url ? 'group/media-item cursor-pointer' : ''"
     :style="url ? { '--mi-bg-rgb': currentTheme.rgb } : undefined"
   >
     <div
@@ -22,7 +22,7 @@
         class="block w-full transition-transform duration-500 ease-out"
         :class="[
           ratio && ratio !== 'original' ? 'h-full object-cover' : 'h-auto',
-          url ? 'group-hover:scale-105' : '',
+          url ? 'group-hover/media-item:scale-105' : '',
         ]"
         @load="$emit('load')"
       />
@@ -49,7 +49,7 @@
           />
           <!-- Animated Outward Arrow -->
           <path
-            class="transition-transform duration-300 ease-out group-hover:translate-x-[1.5px] group-hover:-translate-y-[1.5px]"
+            class="transition-transform duration-300 ease-out group-hover/media-item:translate-x-[1.5px] group-hover/media-item:-translate-y-[1.5px]"
             d="M10.8333 3.5H14.5M14.5 3.5V7.16667M14.5 3.5L7.83333 10.1667"
             stroke="currentColor"
             stroke-width="1.5"
@@ -93,8 +93,8 @@ const currentTheme = computed(
 const cueThemeClasses = computed(() => {
   const isLightText = currentTheme.value.contextType === "light";
   return isLightText
-    ? "border-white/30 text-white shadow-sm group-hover:border-white/60"
-    : "border-indigo/25 text-indigo shadow-sm group-hover:border-indigo/50";
+    ? "border-white/30 text-white shadow-sm group-hover/media-item:border-white/60"
+    : "border-indigo/25 text-indigo shadow-sm group-hover/media-item:border-indigo/50";
 });
 
 const ratioClass = computed(() => {
