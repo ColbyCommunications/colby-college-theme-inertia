@@ -1,0 +1,54 @@
+import { Meta, Canvas } from "@storybook/addon-docs/blocks";
+import * as PopOpenSectionBlockStories from "./PopOpenSectionBlock.stories";
+
+<Meta title="Blocks/PopOpenSection/Documentation" />
+
+# PopOpenSection
+
+The **Pop Open Section** (`acf/pop-open-section`) block displays introductory content (a superheading, heading, paragraph, and action button) on the page while keeping supplementary details tucked inside a slide-out side drawer. When a visitor clicks the button, the drawer opens to reveal rich flexible content blocks without leaving the page.
+
+## When to Use This Block
+
+Use this block when you want to keep a page clean and scannable while still offering deep-dive information on demand.
+
+* **Example uses:**
+  * Summarizing an academic program, department, or initiative with full FAQs, requirements, and contact details in the drawer.
+  * Pairing a concise editorial teaser with extended policy, process, or timeline details.
+  * Presenting event highlights on the page while housing the full schedule or speaker bio grid inside the drawer.
+
+## Preview
+
+<Canvas of={PopOpenSectionBlockStories.Primary} />
+
+## Layout & Drawer Breakdown
+
+### Context Tab (On-Page Content)
+* **Text Alignment:** Aligns the superheading, heading, paragraph, and button `Left` (default) or `Center` within the block.
+* **Component Alignment:** Positions the 8-column container `Left` (default) or `Center` across the 12-column page grid.
+* **Size:** Choose between `Medium` (default) and `Large` typography and button sizing.
+* **Superheading, Heading & Paragraph:** Standard introductory copy. **Heading** is required.
+* **Button Text:** Label for the trigger button that opens the drawer (required; defaults to `Learn More`).
+
+### Drawer Tab (Slide-Out Content)
+* **Drawer Side:** Choose whether the drawer slides in from the `Right` (default) or `Left` side of the viewport.
+* **Drawer Header:** Optional custom title shown at the top of the drawer. If left blank, it automatically falls back to the main **Heading**.
+* **Drawer Items:** A flexible content area where you can stack any combination of:
+  * **Heading** (`h2`–`h6`)
+  * **Paragraph**
+  * **Accordion**
+  * **Context Section** (with its own alignment and size controls)
+  * **Grid**
+
+## Accessibility
+
+* The trigger button includes `role="button"`, `aria-haspopup="dialog"`, and a dynamic `aria-expanded` state that updates when the drawer opens or closes.
+* Keep heading levels inside the drawer logically nested (`h2` → `h3` → `h4`) so screen-reader users can navigate the drawer outline easily.
+* Ensure any images added inside drawer **Grid** or **Context Section** blocks include descriptive alt text.
+* Use clear, action-oriented **Button Text** (e.g., *Read Program Guidelines* rather than *Click Here*).
+
+## Tips for Best Results
+
+* Keep the on-page **Heading** and **Paragraph** concise—just enough context to motivate visitors to click the button.
+* If your on-page heading is long or marketing-focused, set a shorter **Drawer Header** for cleaner orientation inside the slide-out panel.
+* Avoid overloading a single drawer with too many nested sections; group related details with **Heading** blocks or **Accordion** items for readability.
+```[cite: 1]

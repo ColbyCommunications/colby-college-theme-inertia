@@ -1,0 +1,61 @@
+import { Meta, Canvas } from "@storybook/addon-docs/blocks";
+import * as ProgressBarBlockStories from "./ProgressBarBlock.stories";
+
+<Meta title="Blocks/ProgressBar/Documentation" />
+
+# ProgressBar
+
+The **Progress Bar** (`acf/progress-bar`) block displays a visual progress indicator with an optional heading and paragraph, up to two lines of formatted metrics on the left and right, optional scroll-triggered animation, and action buttons underneath.
+
+## When to Use This Block
+
+Use this block whenever you want to highlight progress toward a measurable goal or milestone.
+
+* **Example uses:**
+  * Fundraising or giving campaign trackers showing dollars raised, donor count, and goal completion.
+  * Project or sustainability milestone updates (e.g., percentage of a campus initiative completed).
+  * Enrollment, participation, or completion rate callouts.
+
+## Preview
+
+<Canvas of={ProgressBarBlockStories.Primary} />
+
+## Layout & Option Breakdown
+
+### Header Content
+* **Heading:** Optional title above the progress bar.
+* **Size:** Choose `Medium` (default) or `Large` for the header context and button group.
+* **Text Alignment:** Aligns the heading and paragraph `Left` (default) or `Center`.
+* **Paragraph:** Optional supporting text below the heading.
+
+### Bar & Animation Controls
+* **Bar Fill Percentage (0 - 100):** Controls the filled width of the bar (values outside `0–100` are automatically clamped).
+* **Bar Height:** `Small`, `Medium` (default), `Large`, or `XL`.
+* **Bar Width:** `Small`, `Medium`, `Large` (default), or `XL`.
+* **Bar Color:** Custom hex color for the filled bar (defaults to `#012169`).
+* **Animate Metrics:** When enabled (default), the bar fill and numeric metrics smoothly animate into view as the visitor scrolls.
+
+### Parallel Metrics
+* **Parallel Metrics Position:** Toggle whether the left and right metric rows appear at the **Top** (default) or **Bottom** of the bar.
+* **Parallel Left / Parallel Right:** Each side supports up to 2 lines, and each line can include:
+  * **Metric** (number) formatted as `Number`, `Percentage (%)`, or `Currency ($)`
+  * **Metric Color**
+  * **Text** label and **Text Color**
+  * **Size** (`Small`, `Medium`, `Large`, or `XL`)
+
+### Buttons
+* **Align Buttons:** Aligns the optional button group to the `Left` (default) or `Right`.
+* **Buttons:** Add one or more call-to-action links beneath the progress bar.
+
+## Accessibility
+
+* The bar uses semantic `role="progressbar"` with `aria-valuemin="0"`, `aria-valuemax="100"`, and dynamic `aria-valuenow`.
+* When a **Heading** is provided, the bar is linked to it via `aria-labelledby`; otherwise it falls back to a descriptive `aria-label` (e.g., `Progress: 75%`).
+* Ensure strong color contrast between custom metric/text colors and the page background.
+
+## Tips for Best Results
+
+* Pair the **Bar Fill Percentage** with a matching **Percentage (%)** or **Currency ($)** metric in **Parallel Left** / **Parallel Right** so the visual bar is immediately clear in context.
+* Keep **Parallel Left** and **Parallel Right** text labels brief so they don't crowd on smaller screens.
+* Use decimal values in metrics only when precision matters (the component automatically preserves the number of decimal places you enter).
+```[cite: 5]

@@ -38,18 +38,18 @@ const imageTextBlock = ({
       align_text: alignText,
       caption,
       image: {
-        src: image.src || "https://placehold.co/800x600",
-        url: image.url || image.src || "https://placehold.co/800x600",
+        src: image.src || "https://www.colby.edu/wp-content/uploads/2024/12/20231017_gordoncenteraerial_0030-800x800.jpg",
+        url: image.url || image.src || "https://www.colby.edu/wp-content/uploads/2024/12/20231017_gordoncenteraerial_0030-800x800.jpg",
         alt: image.alt || "Example image",
         width: image.width || 800,
         height: image.height || 600,
         sizes: {
           Landscape:
-            image.sizes?.Landscape || "https://placehold.co/1200x800",
+            image.sizes?.Landscape || "https://www.colby.edu/wp-content/uploads/2024/12/20231017_gordoncenteraerial_0030-800x800.jpg",
           Square:
-            image.sizes?.Square || "https://placehold.co/800x800",
+            image.sizes?.Square || "https://www.colby.edu/wp-content/uploads/2024/12/20231017_gordoncenteraerial_0030-800x800.jpg",
           Square_mobile:
-            image.sizes?.Square_mobile || "https://placehold.co/600x600",
+            image.sizes?.Square_mobile || "https://www.colby.edu/wp-content/uploads/2024/12/20231017_gordoncenteraerial_0030-800x800.jpg",
         },
       },
     },
@@ -94,7 +94,7 @@ const panels = [
             paragraph:
               "<p>Our financial aid program is designed to make a Colby education accessible to students from a wide range of backgrounds.</p>",
             image: {
-              src: "https://placehold.co/1200x800",
+              src: "https://www.colby.edu/wp-content/uploads/2024/12/20231017_gordoncenteraerial_0030-800x800.jpg",
               alt: "Students walking across campus",
             },
             imageScale: "50",

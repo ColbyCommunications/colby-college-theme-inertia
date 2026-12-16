@@ -1,0 +1,178 @@
+import { Meta, Canvas } from "@storybook/addon-docs/blocks";
+import * as MosaicBlockStories from "./MosaicBlock.stories";
+
+<Meta title="Blocks/Mosaic/Documentation" />
+
+# Mosaic
+
+The **Mosaic** block is a flexible, staggered masonry-style grid designed to showcase a curated mix of visual media and editorial content.
+
+It supports combining images, media context cards, call-to-action cards, and block quotes into a dense, responsive layout with customizable column counts, spacing, and per-item column spans.
+
+---
+
+## When to Use This Block
+
+Use the Mosaic block when:
+
+- You want to present a variety of content types (photos, quotes, and CTAs) in a single cohesive section
+- You need a dynamic, editorial-style gallery rather than a rigid uniform grid
+- You want certain featured items to stand out by spanning multiple columns
+- You are highlighting campus life, programs, stories, or event collections
+
+### Example uses:
+
+- Visual photo galleries with interspersed quotes and highlights
+- Editorial feature pages combining imagery with calls to action
+- Admissions or program showcase grids
+- Curated lookbooks or news roundups
+
+---
+
+## Preview
+
+<Canvas of={MosaicBlockStories.Primary} />
+
+---
+
+## Supported Content Items
+
+The Mosaic block uses a flexible content field (**Items**) that allows you to add and reorder four distinct item types:
+
+---
+
+### Image (`media_item`)
+
+Displays a standalone image with an optional caption.
+
+This item is ideal for:
+
+- Highlighting photography and campus scenes
+- Anchoring a multi-column featured tile
+- Balancing text-heavy cards with visual breathing room
+
+---
+
+### Media Context Card (`media_context_card`)
+
+Combines an image with layered editorial context:
+
+- **Eyebrow** – Short introductory label
+- **Heading** – Card title
+- **Paragraph** – Supporting description
+- **CTA** – Link or action button
+
+This item is ideal for:
+
+- Linking to featured articles, labs, or student organizations
+- Providing brief context alongside supporting photography
+
+---
+
+### CTA Card (`cta_card`)
+
+A focused promotional tile containing:
+
+- **Heading** – Primary call-to-action message
+- **Paragraph** – Supporting description
+- **Buttons** – One or more action buttons
+
+This item is ideal for:
+
+- Driving conversions (e.g., applying, visiting, registering)
+- Breaking up photo galleries with clear next steps
+
+---
+
+### Block Quote (`block_quote`)
+
+Highlights a pull quote or testimonial with:
+
+- **Quote** – The quoted statement
+- **Attribution** – Name of the speaker
+- **Role** – Title, class year, or affiliation
+
+This item is ideal for:
+
+- Adding authentic student, faculty, or alumni voices
+- Creating editorial rhythm across a dense grid
+
+---
+
+## Grid & Layout Controls
+
+### Columns (Desktop)
+
+Sets the maximum number of columns on desktop (`lg` breakpoint) screens:
+
+- **2 Columns** – Best for large, editorial pairs and minimal layouts
+- **3 Columns (default)** – Balanced layout for mixed media and cards
+- **4 Columns** – High-density layout for expansive galleries
+
+---
+
+### Minimum Columns (Mobile)
+
+Sets the starting number of columns on small mobile screens:
+
+- **1 Column (default)** – Stacks tiles cleanly for easy mobile reading
+- **2 Columns** – Compact two-up gallery view on mobile
+- **3 Columns** – Dense mobile grid (automatically raises desktop maximum if set higher than Desktop Columns)
+
+---
+
+### Spacing
+
+Controls the horizontal gap and vertical spacing between tiles:
+
+- **Small** – Tight, compact gallery feel
+- **Medium (default)** – Balanced spacing for mixed content types
+- **Large** – Generous breathing room for editorial highlights
+
+---
+
+### Max Column Span (Per Item)
+
+Each item inside the Mosaic block includes a **Max Column Span** selector that adapts to your chosen **Columns (Desktop)** setting:
+
+- Allows individual tiles (such as a hero photo or featured quote) to span `1`, `2`, `3`, or `4` columns
+- Automatically clamps down on smaller tablet and mobile viewports so items never overflow the grid
+
+---
+
+## Layout Behavior
+
+### Responsive Breakpoints
+
+The grid automatically adapts column counts across screen sizes:
+
+- **Mobile (base):** Uses **Minimum Columns (Mobile)**
+- **Small (`sm`):** Scales up to at least 2 columns (capped by desktop maximum)
+- **Medium (`md`):** Uses 3 columns when Desktop is set to 4; otherwise matches Small
+- **Desktop (`lg`):** Uses **Columns (Desktop)**
+
+### Masonry Density
+
+The Mosaic grid uses a dense auto-flow masonry layout:
+
+- Each item's height is measured dynamically so shorter and taller tiles pack together neatly without leaving awkward vertical gaps
+- If images finish loading or the browser window resizes, the grid automatically recalculates tile positions
+
+---
+
+## Accessibility
+
+The Mosaic block is built with accessibility considerations:
+
+- All images should include descriptive alt text for screen readers
+- Buttons and links inside cards are keyboard navigable and clearly labeled
+- Content flows cleanly into fewer columns on smaller viewports to preserve readability
+
+---
+
+## Tips for Best Results
+
+- **Mix content types thoughtfully:** Alternate images with CTA cards and block quotes to keep the layout visually engaging
+- **Use column spans sparingly:** Feature 1–2 wider tiles per section to create hierarchy without crowding the grid
+- **Keep card copy concise:** Short headings and paragraphs help cards align harmoniously alongside photography
+- **Test mobile stacking:** Use `1 Column` on mobile whenever your mosaic includes text-heavy cards or quotes

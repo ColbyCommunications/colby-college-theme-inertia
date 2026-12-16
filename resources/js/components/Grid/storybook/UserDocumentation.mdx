@@ -1,0 +1,55 @@
+import { Meta, Canvas } from "@storybook/addon-docs/blocks";
+import * as GridBlockStories from "./GridBlock.stories";
+
+<Meta title="Blocks/Grid/Documentation" />
+
+# Grid
+
+The **Grid** block (`acf/grid`) is a flexible, even-row structural layout supporting up to 8 columns on desktop. It lets content editors combine **Images**, **CTA Cards**, **Block Quotes**, and **Media Context Cards** into cohesive, responsive multi-column grids with per-item column spanning.
+
+## When to Use This Block
+
+Use the Grid block when you want to arrange related visual and editorial content in a balanced, responsive matrix:
+
+- Showcasing a mix of photography, call-to-action cards, and pull quotes in a single section
+- Building multi-column galleries or feature bento-style layouts using custom column spans
+- Creating uniform rows of square, landscape, or portrait cards
+
+*Example uses:* Department highlights, campus photo essays paired with quotes, or landing-page feature matrices combining imagery and calls to action.
+
+
+## Layout / Mode Breakdown
+
+### Grid Settings
+
+- **Columns (Desktop):** Choose `2` through `8` columns (`4` by default). The grid scales progressively across mobile, `sm`, `md`, and `lg` breakpoints.
+- **Minimum Columns (Mobile):** Choose `1`, `2`, `3`, or `4` columns (`1` by default) to control how tightly items stack on narrow screens.
+- **Spacing:** Choose `None`, `Small`, `Medium` (default), or `Large` gutter spacing between cells.
+- **Row Height:**
+  - **Match Tallest in Row (`stretch`, default):** All items in a row stretch to match the tallest item.
+  - **Uniform Square (`square`):** Applies a `1:1` aspect ratio to 1-column items.
+  - **Uniform Landscape (`landscape`):** Applies a `4:3` aspect ratio to 1-column items.
+  - **Uniform Portrait (`portrait`):** Applies a `3:4` aspect ratio to 1-column items.
+  - *Note:* Multi-column items automatically stretch to align with their 1-column neighbors when a uniform aspect ratio is selected.
+
+### Supported Grid Items & Column Span
+
+Each item added to the **Grid Items** flexible content area supports a **Column Span** selector tailored to the active **Columns (Desktop)** setting (e.g., 1–4 columns when a 4-column grid is active):
+
+- **Image (`media_item`):** Displays a photo or video that fills its cell using `object-cover`.
+- **CTA Card (`cta_card`):** Displays a heading, body paragraph, and action button(s).
+- **Block Quote (`block_quote`):** Highlights a featured quote and attribution.
+- **Media Context Card (`media_context_card`):** Pairs media with contextual text and a CTA link.
+
+## Accessibility
+
+- **Alt Text:** Always provide descriptive `alt` text for every Image and Media Context Card so screen reader users understand the visual content.
+- **Heading & Link Clarity:** Use concise, meaningful button and link labels on CTA Cards and Media Context Cards instead of generic text like "Click here."
+- **Semantic Structure:** The block wraps content in a `<section>` landmark and uses CSS Grid for layout rather than tables, preserving natural DOM reading and keyboard tab order.
+- **Contrast:** Ensure text overlaid on or adjacent to imagery maintains sufficient color contrast against its background.
+
+## Tips for Best Results
+
+- **Balance your rows:** Keep the sum of column spans in each row equal to your **Columns (Desktop)** count to avoid trailing empty slots.
+- **Watch mobile density:** Avoid setting **Minimum Columns (Mobile)** above `2` when mixing text-heavy cards (CTA Cards or Block Quotes), as narrow columns can cause awkward line wrapping.
+- **Choose matching crop ratios:** Because images use `object-cover` to fill cells, select **Row Height** presets that closely match your source photography orientation to prevent excessive cropping.

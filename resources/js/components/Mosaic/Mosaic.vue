@@ -63,7 +63,7 @@ const props = defineProps({
 });
 
 const componentMap = {
-  media_item: MediaItem,
+  media_item: MediaItem,  
   media_context_card: MediaContextCard,
   cta_card: CtaCard,
   block_quote: BlockQuote,
