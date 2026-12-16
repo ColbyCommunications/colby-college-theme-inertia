@@ -67,7 +67,7 @@
         >
           <div
             v-if="!resolvedIsPost && resolvedSidebar"
-            class="sidebar-page__secondary mb-16 md:col-span-3 md:mb-0 xl:col-span-2 [&>div+div]:mt-7"
+            class="sidebar-page__secondary mb-16 md:col-span-3 md:mb-0 xl:col-span-2 [&>div+div]:mt-7 md:mb-4"
           >
             <SubpageNav
               :heading="resolvedSidebar.nav?.heading"
