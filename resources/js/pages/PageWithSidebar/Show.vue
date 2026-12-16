@@ -30,7 +30,7 @@
             />
           </div>
           <div
-            class="[&>div>section:not(:first-child)]:mt-20 [&>div>section[data-block-name='core/heading']_a]:underline [&>div>section[data-block-name='core/heading']_a:hover]:no-underline [&>div>section[data-block-name='core/heading']+section]:mt-[20px]"
+            class="[&>div>section:not(:first-child)]:mt-20 [&>div>section:last-child]:mb-20 [&>div>section[data-block-name='core/heading']_a]:underline [&>div>section[data-block-name='core/heading']_a:hover]:no-underline [&>div>section[data-block-name='core/heading']+section]:mt-[20px]"
             :class="
               !resolvedIsPost
                 ? 'sidebar-page__main md:col-span-9 xl:col-start-4'
