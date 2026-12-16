@@ -60,6 +60,7 @@ const articleGridProps = computed(() => {
       ...props,
       display_posts_method: "manual",
       items: props.initial_items || [],
+      api_source: props.api,
     };
   }
   return { ...props };

@@ -126,6 +126,7 @@
             :paragraph="item.paragraph"
             :buttons="item.buttons"
             class="pt-4"
+            :fromApi="api_source === 'people' || api_source === 'Alumni' || api_source === 'Arts' || api_source === 'AI'"
           />
         </div>
       </div>
