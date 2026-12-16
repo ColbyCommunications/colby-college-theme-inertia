@@ -705,10 +705,14 @@ function colby_get_single_menu_items(
 
 if ($post->post_type === 'people') {
 
-    $people_menu_items =
-        colby_get_single_menu_items(
-            'People Menu'
-        );
+    $people_menu = wp_get_nav_menu_items('People Menu');
+
+    $people_menu_items = array_map(function ($item) {
+        return [
+            'title' => $item->title,
+            'url'   => $item->url,
+        ];
+    }, $people_menu ?: []);
 
     $acf_data = [
         'phone' =>
