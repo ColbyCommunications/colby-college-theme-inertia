@@ -7,7 +7,7 @@
         />
       </div>
 
-      <div class="mx-auto max-w-screen-2xl px-5 my-10">
+      <div class="mx-auto max-w-screen-2xl px-5 my-20">
         <h2
           class="mb-5 font-extended text-24 leading-110 font-normal text-indigo"
         >
