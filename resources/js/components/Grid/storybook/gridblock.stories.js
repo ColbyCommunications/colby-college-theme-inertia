@@ -1,6 +1,6 @@
 import Grid from "../Grid.vue";
 import { expect } from "storybook/test";
-import { sampleGridItems } from "./Grid.stories";
+import { sampleGridItems } from "./grid.stories";
 
 export default {
   title: "Blocks/Grid",
